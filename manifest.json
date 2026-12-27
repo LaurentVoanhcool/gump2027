@@ -1,0 +1,52 @@
+{
+  "name": "gump2027",
+  "version": "0.1.0",
+  "updated_at": "2026-12-27T18:29:36.294Z",
+  "files": [
+    {
+      "path": "voanh.bat",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "7418dade5626a99f045ab5f8e738926fe1d1dc4a9509025a0c75e3756c62ce2f"
+    },
+    {
+      "path": "requirements.txt",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "15d269e39892aab89e83fe54ac9f181bed69a7665b4e140f767e804b800d7570"
+    },
+    {
+      "path": ".gitignore",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "b409d51909422c4a637583b0fbab1811d7c1f1378580c88e2b9781beab1b5977"
+    },
+    {
+      "path": "README.md",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "be44dbedf61d998baf661a40dcd332b52e8d94beb8194800b7a1d58426cb4f67"
+    },
+    {
+      "path": "app/__init__.py",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "1f7a38a43df2f37b3af3749fc53fd519212d930e0c1545e9cf90b2819a56f43c"
+    },
+    {
+      "path": "app/main.py",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "6b23c9687b4b56c239d3d737d730c216fe217f41f371333d016e10406e441e09"
+    },
+    {
+      "path": "app/static/index.html",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "76e567c709b84492fdfa119303b7d8ebc513945046b317cbd1c1510a366bb0dd"
+    },
+    {
+      "path": "docs/README.md",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "135bfd7df09e26807b7dfab700ff9425a97ea1ea79b90e633a9003c9f869d1ae"
+    },
+    {
+      "path": "scripts/update.py",
+      "updated_at": "2026-12-27T18:29:36.294Z",
+      "sha256": "2a3eb3bef77c1887fc32fae06ec3c078b8d4bd5f353a5b014a9a9c8b7c0e53e1"
+    }
+  ]
+}
